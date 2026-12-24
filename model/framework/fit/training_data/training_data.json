@@ -1,0 +1,32 @@
+{
+  "eos_id": "eos8lok",
+  "slug": "s2dv-hbv",
+  "task": "Annotation",
+  "subtask": "Activity prediction",
+  "status": "unreleased",
+  "caveat": "The authors did not publish the training set: 4,411 values (IC50 and EC50 together) against hepatitis B virus from ChEMBL. The totals in the paper match ChEMBL 29, but how the values were chosen is only partly described.",
+  "licence_note": "No data is stored. ChEMBL is CC BY-SA 3.0, as in the October record.",
+  "label_origin": "measured",
+  "negatives": "measured",
+  "training_subset": "none",
+  "data_match": "none",
+  "endpoints": [
+    {
+      "name": "hbv_prob",
+      "status": "unreleased",
+      "reason_code": "not_released",
+      "reason": "The paper says the data is in github.com/NTU-MedAI/S2DV, but that repository only holds the trained models.",
+      "label_type": "binarised",
+      "label_rule": "1: IC50 or EC50 below 1 uM against hepatitis B virus",
+      "cut_chosen_by": "authors",
+      "dataset_url": "https://doi.org/10.1093/bib/bbab593",
+      "evidence": "Paper (PMC8921627), tables 1 and 8: 3,582 positives and 829 negatives; December 2026 review of the repository and its history; ChEMBL 29 release notes have the same totals",
+      "confidence": "high"
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and coverage table)",
+    "collected": "October 2026",
+    "converted": "2026-12-24"
+  }
+}
